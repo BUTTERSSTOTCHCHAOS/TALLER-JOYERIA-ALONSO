@@ -237,7 +237,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (filter === 'reparaciones') {
             if (grid) grid.style.display = 'none';
-            if (repairsPanel) repairsPanel.style.display = '';
+            if (repairsPanel) repairsPanel.style.display = 'block';
         } else {
             if (grid) grid.style.display = '';
             if (repairsPanel) repairsPanel.style.display = 'none';
