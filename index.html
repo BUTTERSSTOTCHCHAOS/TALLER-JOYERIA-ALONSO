@@ -1184,6 +1184,17 @@
             .guarantee-grid { grid-template-columns: 1fr; }
             .footer-grid { grid-template-columns: 1fr; }
         }
+    
+.catalog-new .catalog-open{width:100%;height:100%;padding:0;border:0;background:var(--cream-alt);cursor:zoom-in;display:block;position:relative}
+.catalog-new .product-img{object-fit:contain}
+.catalog-new:hover .product-img{transform:none}
+.catalog-count{position:absolute;bottom:10px;right:10px;background:rgba(255,255,255,.94);color:#302a20;border-radius:20px;padding:7px 11px;font:11px var(--font-body, sans-serif)}
+.catalog-dialog{width:min(920px,94vw);max-height:94dvh;padding:16px;border:1px solid #c3a56b;border-radius:16px;background:#faf7f0;color:#29251e}
+.catalog-dialog::backdrop{background:rgba(0,0,0,.78)}
+.catalog-dialog img{display:block;width:100%;height:min(65dvh,700px);object-fit:contain;background:#eeeae2}
+.catalog-dialog-header,.catalog-dialog-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 12px}
+.catalog-dialog-controls{margin:12px 0 0}.catalog-dialog button{border:1px solid #aa8a51;border-radius:24px;background:#fffaf0;padding:10px 16px;color:#29251e;cursor:pointer}.catalog-dialog h3{margin:0;font-size:20px}.catalog-dialog p{font-size:13px;line-height:1.5}
+
     </style>
 </head>
 <body>
@@ -1256,7 +1267,7 @@
             </div>
         </a>
         <a href="#coleccion" data-filter="oro" class="mosaic-card">
-            <img src="assets/img/mosaic-oro.jpg" class="mosaic-img" alt="Oro 10K y 14K">
+            <img src="assets/img/mosaic-oro.jpg" class="mosaic-img" alt="Joyería de oro 10K">
             <div class="mosaic-overlay">
                 <h3>Oro</h3>
                 <p>Anillos, collares y más →</p>
@@ -1292,13 +1303,123 @@
     <div class="filter-pills sub-pills" id="subcat-pills"></div>
 
     <section class="products-grid">
+        <!-- catalogo-diciembre-inicio -->
+<article class="product-card catalog-new" data-cat="oro" data-subcat="esclavas" data-images="[&quot;assets/img/catalogo/esclava-griega-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Esclava con marco griego"><img src="assets/img/catalogo/esclava-griega-1.webp" class="product-img" alt="Esclava con marco griego" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Esclava con marco griego</div><div class="product-desc">Oro 10K · 70 g. Placa personalizada con marco de grecas.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="pulseras" data-images="[&quot;assets/img/catalogo/pulso-guccino-10-1.webp&quot;, &quot;assets/img/catalogo/pulso-guccino-10-2.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Pulso guccino de 5 mm"><img src="assets/img/catalogo/pulso-guccino-10-1.webp" class="product-img" alt="Pulso guccino de 5 mm" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 2</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Pulso guccino de 5 mm</div><div class="product-desc">Oro 10K · 10 g · 5 mm de ancho.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="pulseras" data-images="[&quot;assets/img/catalogo/pulso-guccino-25-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Pulso guccino de 25 g"><img src="assets/img/catalogo/pulso-guccino-25-1.webp" class="product-img" alt="Pulso guccino de 25 g" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Pulso guccino de 25 g</div><div class="product-desc">Oro 10K · 25 g. Tejido guccino con broche de caja.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="plata" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-plata-placa-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena de plata con placa"><img src="assets/img/catalogo/cadena-plata-placa-1.webp" class="product-img" alt="Cadena de plata con placa" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Plata</div><div class="product-title">Cadena de plata con placa</div><div class="product-desc">5 mm de ancho. Nombre personalizado y broche largo.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="plata" data-subcat="esclavas" data-images="[&quot;assets/img/catalogo/esclavas-plata-5-1.webp&quot;, &quot;assets/img/catalogo/esclavas-plata-5-2.webp&quot;, &quot;assets/img/catalogo/esclavas-plata-5-3.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Esclavas de plata de 5 mm"><img src="assets/img/catalogo/esclavas-plata-5-1.webp" class="product-img" alt="Esclavas de plata de 5 mm" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 3</span></button></div>
+<div class="product-info"><div class="product-material">Plata</div><div class="product-title">Esclavas de plata de 5 mm</div><div class="product-desc">5 mm de ancho · hasta 23 cm de largo. Incluyen el nombre personalizado.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="plata" data-subcat="esclavas" data-images="[&quot;assets/img/catalogo/esclava-marco-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Esclava con marco diamantado"><img src="assets/img/catalogo/esclava-marco-1.webp" class="product-img" alt="Esclava con marco diamantado" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Plata</div><div class="product-title">Esclava con marco diamantado</div><div class="product-desc">5 mm de ancho. Placa con nombre y marco diamantado.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="plata" data-subcat="esclavas" data-images="[&quot;assets/img/catalogo/esclava-petatillo-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Esclava de plata petatillo"><img src="assets/img/catalogo/esclava-petatillo-1.webp" class="product-img" alt="Esclava de plata petatillo" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Plata</div><div class="product-title">Esclava de plata petatillo</div><div class="product-desc">Tejido petatillo con nombre personalizado. Consulta medidas y peso.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-nombre-15-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena con nombre y piedras · 15 g"><img src="assets/img/catalogo/cadena-nombre-15-1.webp" class="product-img" alt="Cadena con nombre y piedras · 15 g" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena con nombre y piedras · 15 g</div><div class="product-desc">Oro 10K · 50 cm · 15 g. Nombre en sencillo con piedras.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="anillos" data-images="[&quot;assets/img/catalogo/anillos-sello-1.webp&quot;, &quot;assets/img/catalogo/anillos-sello-2.webp&quot;, &quot;assets/img/catalogo/anillos-sello-3.webp&quot;, &quot;assets/img/catalogo/anillos-sello-4.webp&quot;, &quot;assets/img/catalogo/anillos-sello-5.webp&quot;, &quot;assets/img/catalogo/anillos-sello-6.webp&quot;, &quot;assets/img/catalogo/anillos-sello-7.webp&quot;, &quot;assets/img/catalogo/anillos-sello-8.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Anillos sello personalizados"><img src="assets/img/catalogo/anillos-sello-1.webp" class="product-img" alt="Anillos sello personalizados" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 8</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Anillos sello personalizados</div><div class="product-desc">Oro 10K. Diseños con iniciales, nombre o motivos religiosos. Consulta peso, talla y opciones de piedras.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="plata" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-religiosa-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena de plata con placas"><img src="assets/img/catalogo/cadena-religiosa-1.webp" class="product-img" alt="Cadena de plata con placas" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Plata</div><div class="product-title">Cadena de plata con placas</div><div class="product-desc">Placas y dije personalizables: San Judas, Santa Muerte u otro diseño a cotizar.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="anillos" data-images="[&quot;assets/img/catalogo/anillo-nombre-5-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Anillo con nombre · 5 g"><img src="assets/img/catalogo/anillo-nombre-5-1.webp" class="product-img" alt="Anillo con nombre · 5 g" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Anillo con nombre · 5 g</div><div class="product-desc">Oro 10K · 5 g. Nombre personalizado; consulta tu talla.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="anillos" data-images="[&quot;assets/img/catalogo/anillos-nombre-3-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Anillos con nombre · 3 g"><img src="assets/img/catalogo/anillos-nombre-3-1.webp" class="product-img" alt="Anillos con nombre · 3 g" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Anillos con nombre · 3 g</div><div class="product-desc">Oro 10K · 3 g. Diseños personalizados con nombre.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="pulseras" data-images="[&quot;assets/img/catalogo/pulsos-3-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Pulsos de 3 mm"><img src="assets/img/catalogo/pulsos-3-1.webp" class="product-img" alt="Pulsos de 3 mm" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Pulsos de 3 mm</div><div class="product-desc">Oro 10K · 3 mm de ancho · desde 3 g · hasta 17 cm de largo.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/juego-guccino-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena y pulso guccino"><img src="assets/img/catalogo/juego-guccino-1.webp" class="product-img" alt="Cadena y pulso guccino" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena y pulso guccino</div><div class="product-desc">Oro 10K. Cadena: 60 cm y 33 g. Pulso: 17 cm y 14 g. Cotiza la pieza que prefieras.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="plata" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-sofia-1.webp&quot;, &quot;assets/img/catalogo/cadena-sofia-2.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena de plata con nombre diamantado"><img src="assets/img/catalogo/cadena-sofia-1.webp" class="product-img" alt="Cadena de plata con nombre diamantado" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 2</span></button></div>
+<div class="product-info"><div class="product-material">Plata</div><div class="product-title">Cadena de plata con nombre diamantado</div><div class="product-desc">5 mm de ancho. Nombre en sencillo con acabado diamantado.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="pulseras" data-images="[&quot;assets/img/catalogo/pulso-corazon-1.webp&quot;, &quot;assets/img/catalogo/pulso-corazon-2.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Pulso con corazón e inicial"><img src="assets/img/catalogo/pulso-corazon-1.webp" class="product-img" alt="Pulso con corazón e inicial" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 2</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Pulso con corazón e inicial</div><div class="product-desc">Oro 10K · desde 6 g. Broche en forma de corazón e inicial con zirconia.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-chino-zirconia-1.webp&quot;, &quot;assets/img/catalogo/cadena-chino-zirconia-2.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena tejido chino con nombre"><img src="assets/img/catalogo/cadena-chino-zirconia-1.webp" class="product-img" alt="Cadena tejido chino con nombre" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 2</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena tejido chino con nombre</div><div class="product-desc">Oro 10K · 50 cm · 30 g. Nombre en sencillo con zirconia.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-guccino-nombre-1.webp&quot;, &quot;assets/img/catalogo/cadena-guccino-nombre-2.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena guccino con nombre"><img src="assets/img/catalogo/cadena-guccino-nombre-1.webp" class="product-img" alt="Cadena guccino con nombre" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 2</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena guccino con nombre</div><div class="product-desc">Oro 10K · desde 40 g. Nombre personalizado en sencillo.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="plata" data-subcat="esclavas" data-images="[&quot;assets/img/catalogo/esclava-guccino-plata-1.webp&quot;, &quot;assets/img/catalogo/esclava-guccino-plata-2.webp&quot;, &quot;assets/img/catalogo/esclava-guccino-plata-3.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Esclava guccino de plata"><img src="assets/img/catalogo/esclava-guccino-plata-1.webp" class="product-img" alt="Esclava guccino de plata" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 3</span></button></div>
+<div class="product-info"><div class="product-material">Plata</div><div class="product-title">Esclava guccino de plata</div><div class="product-desc">7 mm de ancho. Nombre personalizado en la placa.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="dijes" data-images="[&quot;assets/img/catalogo/dije-personalizado-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Dije personalizado"><img src="assets/img/catalogo/dije-personalizado-1.webp" class="product-img" alt="Dije personalizado" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Dije personalizado</div><div class="product-desc">Oro 10K · desde 7 g. Iniciales y diseño a cotizar.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="esclavas" data-images="[&quot;assets/img/catalogo/esclavas-doble-10-1.webp&quot;, &quot;assets/img/catalogo/esclavas-doble-10-2.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Esclavas tejido doble"><img src="assets/img/catalogo/esclavas-doble-10-1.webp" class="product-img" alt="Esclavas tejido doble" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 2</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Esclavas tejido doble</div><div class="product-desc">Oro 10K · desde 10 g. Dos tejidos de 3 mm para un ancho total de 6 mm. Nombre personalizado.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="esclavas" data-images="[&quot;assets/img/catalogo/esclava-doble-30-1.webp&quot;, &quot;assets/img/catalogo/esclava-doble-30-2.webp&quot;, &quot;assets/img/catalogo/esclava-doble-30-3.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Esclava doble de 30 g"><img src="assets/img/catalogo/esclava-doble-30-1.webp" class="product-img" alt="Esclava doble de 30 g" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 3</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Esclava doble de 30 g</div><div class="product-desc">Oro 10K · 30 g. Incluye el nombre personalizado.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-guccino-40-1.webp&quot;, &quot;assets/img/catalogo/cadena-guccino-40-2.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena guccino de 40 cm"><img src="assets/img/catalogo/cadena-guccino-40-1.webp" class="product-img" alt="Cadena guccino de 40 cm" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 2</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena guccino de 40 cm</div><div class="product-desc">Oro 10K · 40 cm de largo. Consulta el peso y las medidas disponibles.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="plata" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadenas-plata-anchos-1.webp&quot;, &quot;assets/img/catalogo/cadenas-plata-anchos-2.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadenas de plata en varios anchos"><img src="assets/img/catalogo/cadenas-plata-anchos-1.webp" class="product-img" alt="Cadenas de plata en varios anchos" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 2</span></button></div>
+<div class="product-info"><div class="product-material">Plata</div><div class="product-title">Cadenas de plata en varios anchos</div><div class="product-desc">Opciones de 3, 4 y 5 mm de ancho. Nombre, iniciales y largo a cotizar.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-nombre-30-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena con nombre y piedras · 30 g"><img src="assets/img/catalogo/cadena-nombre-30-1.webp" class="product-img" alt="Cadena con nombre y piedras · 30 g" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena con nombre y piedras · 30 g</div><div class="product-desc">Oro 10K · 60 cm · 30 g. Nombre en sencillo con piedras.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-placa-corazon-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena con placa y corazón"><img src="assets/img/catalogo/cadena-placa-corazon-1.webp" class="product-img" alt="Cadena con placa y corazón" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena con placa y corazón</div><div class="product-desc">Oro 10K · 40 cm · 35 g. Placa con nombre personalizado y detalle de corazón.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-nombre-25-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena con nombre y piedras · 25 g"><img src="assets/img/catalogo/cadena-nombre-25-1.webp" class="product-img" alt="Cadena con nombre y piedras · 25 g" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena con nombre y piedras · 25 g</div><div class="product-desc">Oro 10K · 5 mm de ancho · 50 cm · 25 g. Nombre en sencillo con piedras.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-inicial-30-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena con inicial · 30 g"><img src="assets/img/catalogo/cadena-inicial-30-1.webp" class="product-img" alt="Cadena con inicial · 30 g" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena con inicial · 30 g</div><div class="product-desc">Oro 10K · 5 mm de ancho · 60 cm · 30 g. Inicial personalizada.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-placa-religiosa-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena con placa personalizada"><img src="assets/img/catalogo/cadena-placa-religiosa-1.webp" class="product-img" alt="Cadena con placa personalizada" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena con placa personalizada</div><div class="product-desc">Oro 10K · 4 mm de ancho · 40 cm · modelo de 15 g. Se puede fabricar desde 11 g.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-iniciales-22-1.webp&quot;, &quot;assets/img/catalogo/cadena-iniciales-22-2.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena con iniciales · 22 g"><img src="assets/img/catalogo/cadena-iniciales-22-1.webp" class="product-img" alt="Cadena con iniciales · 22 g" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 2</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena con iniciales · 22 g</div><div class="product-desc">Oro 10K · 5 mm de ancho · 50 cm · 22 g. Personaliza las iniciales de la placa.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-inicial-piedras-1.webp&quot;, &quot;assets/img/catalogo/cadena-inicial-piedras-2.webp&quot;, &quot;assets/img/catalogo/cadena-inicial-piedras-3.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena con inicial y piedras"><img src="assets/img/catalogo/cadena-inicial-piedras-1.webp" class="product-img" alt="Cadena con inicial y piedras" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 3</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena con inicial y piedras</div><div class="product-desc">Oro 10K · 3 mm de ancho · 40 cm · 8 g. Inicial personalizada con piedras.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-placa-nombre-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena con nombre en placa"><img src="assets/img/catalogo/cadena-placa-nombre-1.webp" class="product-img" alt="Cadena con nombre en placa" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena con nombre en placa</div><div class="product-desc">Oro 10K. Placa con nombre personalizado; consulta largo, ancho y peso.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="pulseras" data-images="[&quot;assets/img/catalogo/pulso-cartier-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Pulso tejido Cartier"><img src="assets/img/catalogo/pulso-cartier-1.webp" class="product-img" alt="Pulso tejido Cartier" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Pulso tejido Cartier</div><div class="product-desc">Oro 10K · 40 g. Puede incluir una inicial personalizada.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="plata" data-subcat="esclavas" data-images="[&quot;assets/img/catalogo/esclava-militar-1.webp&quot;, &quot;assets/img/catalogo/esclava-militar-2.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Esclava de plata con broche militar"><img src="assets/img/catalogo/esclava-militar-1.webp" class="product-img" alt="Esclava de plata con broche militar" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 2</span></button></div>
+<div class="product-info"><div class="product-material">Plata</div><div class="product-title">Esclava de plata con broche militar</div><div class="product-desc">7 mm de ancho. También se puede cotizar con placa y broche como los modelos de 5 mm.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="oro" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-nombre-diamantado-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena con nombre diamantado"><img src="assets/img/catalogo/cadena-nombre-diamantado-1.webp" class="product-img" alt="Cadena con nombre diamantado" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Oro 10K</div><div class="product-title">Cadena con nombre diamantado</div><div class="product-desc">Oro 10K · 3 mm de ancho · 40 cm. Nombre en sencillo con acabado diamantado.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+<article class="product-card catalog-new" data-cat="plata" data-subcat="collares" data-images="[&quot;assets/img/catalogo/cadena-plata-40-1.webp&quot;]">
+<div class="product-img-wrap"><button class="catalog-open" type="button" aria-label="Ver fotografías: Cadena de plata de 40 cm"><img src="assets/img/catalogo/cadena-plata-40-1.webp" class="product-img" alt="Cadena de plata de 40 cm" loading="lazy" decoding="async"><span class="catalog-count">Ver fotos · 1</span></button></div>
+<div class="product-info"><div class="product-material">Plata</div><div class="product-title">Cadena de plata de 40 cm</div><div class="product-desc">5 mm de ancho · 40 cm de largo. Placa con nombre personalizado.</div><div class="product-bottom"><div class="product-price">Cotización</div><button class="btn-add" type="button">COTIZAR</button></div></div></article>
+        <!-- catalogo-diciembre-fin -->
         <div class="product-card" data-cat="oro" data-subcat="esclavas">
             <span class="badge">MÁS PEDIDO</span>
             <div class="product-img-wrap">
                 <img src="assets/img/prod-esclava-diamantado.jpg" class="product-img" alt="Esclava tejido chino diamantada">
             </div>
             <div class="product-info">
-                <div class="product-material">Oro 14K / Diamantado</div>
+                <div class="product-material">Oro 10K / Diamantado</div>
                 <div class="product-title">Esclava Tejido Chino Diamantada</div>
                 <div class="product-desc">Tejido artesanal reforzado, placa con corte diamante.</div>
                 <div class="product-bottom">
@@ -1314,7 +1435,7 @@
                 <img src="assets/img/prod-castaneda.jpg" class="product-img" alt="Esclava con nombre grabado Castañeda">
             </div>
             <div class="product-info">
-                <div class="product-material">Oro 14K / Grabado</div>
+                <div class="product-material">Oro 10K / Grabado</div>
                 <div class="product-title">Esclava con Nombre Grabado</div>
                 <div class="product-desc">Tu nombre o apellido, grabado a la medida.</div>
                 <div class="product-bottom">
@@ -1378,7 +1499,7 @@
                 <img src="assets/img/prod-collar-placa.jpg" class="product-img" alt="Collar con placa de nombre">
             </div>
             <div class="product-info">
-                <div class="product-material">Oro 14K</div>
+                <div class="product-material">Oro 10K</div>
                 <div class="product-title">Collar con Placa de Nombre</div>
                 <div class="product-desc">Nombre en letra cursiva, acabado espejo.</div>
                 <div class="product-bottom">
@@ -1394,7 +1515,7 @@
                 <img src="assets/img/prod-collar-doble.jpg" class="product-img" alt="Collar doble con dos nombres">
             </div>
             <div class="product-info">
-                <div class="product-material">Oro 14K</div>
+                <div class="product-material">Oro 10K</div>
                 <div class="product-title">Collar Doble Cadena, Dos Nombres</div>
                 <div class="product-desc">Ideal para compartir con alguien especial.</div>
                 <div class="product-bottom">
@@ -1410,7 +1531,7 @@
                 <img src="assets/img/prod-collar-capas.jpg" class="product-img" alt="Collar en capas con dije de corazón">
             </div>
             <div class="product-info">
-                <div class="product-material">Oro 14K</div>
+                <div class="product-material">Oro 10K</div>
                 <div class="product-title">Collar en Capas con Dije</div>
                 <div class="product-desc">Varias cadenas y un dije de corazón con nombre.</div>
                 <div class="product-bottom">
@@ -1477,9 +1598,7 @@
         <p>Los quilates (K) indican la proporción de oro de una aleación, sobre un total de 24 partes. Un número mayor significa más contenido de oro; no necesariamente mayor resistencia al uso.</p>
         <div class="repairs-grid" style="margin-top:24px;">
             <div class="repair-item"><h3>Oro 10K · 41.7 % de oro</h3><p>Contiene 10 partes de oro de cada 24. Se combina con otros metales para obtener una aleación habitualmente más dura que las de mayor pureza. Es una de las opciones que mostramos en nuestras piezas.</p></div>
-            <div class="repair-item"><h3>Oro 14K · 58.3 % de oro</h3><p>Contiene 14 partes de oro de cada 24. Combina contenido de oro y resistencia para muchas piezas de uso cotidiano. También está presente en nuestros trabajos destacados.</p></div>
-            <div class="repair-item"><h3>Oro 18K · 75 % de oro</h3><p>Contiene 18 partes de oro de cada 24. Tiene una mayor proporción de oro que el 10K y 14K. Consulta si está disponible para el diseño que tienes en mente.</p></div>
-            <div class="repair-item"><h3>Oro 24K · Oro prácticamente puro</h3><p>Es la referencia de máxima pureza del oro. Es más blando y puede deformarse con mayor facilidad, por lo que no suele ser la primera opción para piezas expuestas al uso diario. Consulta disponibilidad y viabilidad para tu proyecto.</p></div>
+            <div class="repair-item"><h3>¿Prefieres tu pieza en oro 14K?</h3><p>Las piezas de oro se presentan en 10K. También puedes solicitar una cotización en oro 14K: contáctanos para revisar tu diseño y confirmar el precio.</p></div>
         </div>
         <p style="margin-top:24px;">El color amarillo, blanco o rosa depende de los metales de la aleación, no solo de los quilates. En plata, la denominación 925 indica un 92.5 % de plata. Te orientamos sobre el material, el acabado y las opciones disponibles antes de cotizar tu pieza personalizada.</p>
         <a href="https://wa.me/528124082017?text=Hola%2C%20quiero%20asesor%C3%ADa%20sobre%20los%20materiales%20para%20una%20pieza%20personalizada." target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:20px;">CONSULTAR MATERIALES Y COTIZAR</a>

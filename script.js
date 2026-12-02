@@ -270,3 +270,35 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+
+// Photographs for each catalog piece; native dialog supports Escape and focus restoration.
+document.addEventListener('DOMContentLoaded', () => {
+    const dialog = document.createElement('dialog');
+    dialog.className = 'catalog-dialog';
+    dialog.setAttribute('aria-labelledby', 'catalog-photo-title');
+    dialog.innerHTML = '<div class="catalog-dialog-header"><h3 id="catalog-photo-title"></h3><button type="button" class="catalog-close" aria-label="Cerrar fotografías">Cerrar ×</button></div><img alt=""><p class="catalog-photo-desc"></p><div class="catalog-dialog-controls"><button type="button" class="catalog-prev" aria-label="Fotografía anterior">← Anterior</button><span class="catalog-position" aria-live="polite"></span><button type="button" class="catalog-next" aria-label="Fotografía siguiente">Siguiente →</button></div>';
+    document.body.append(dialog);
+    let images = [], position = 0, title = '';
+    const show = () => {
+        dialog.querySelector('img').src = images[position];
+        dialog.querySelector('img').alt = title + ' · fotografía ' + (position + 1);
+        dialog.querySelector('.catalog-position').textContent = (position + 1) + ' / ' + images.length;
+        dialog.querySelector('.catalog-prev').disabled = images.length < 2;
+        dialog.querySelector('.catalog-next').disabled = images.length < 2;
+    };
+    const move = step => { position = (position + step + images.length) % images.length; show(); };
+    document.querySelectorAll('.catalog-open').forEach(button => button.addEventListener('click', () => {
+        const card = button.closest('.product-card');
+        images = JSON.parse(card.dataset.images); position = 0;
+        title = card.querySelector('.product-title').textContent;
+        dialog.querySelector('h3').textContent = title;
+        dialog.querySelector('.catalog-photo-desc').textContent = card.querySelector('.product-desc').textContent;
+        show(); dialog.showModal();
+    }));
+    dialog.querySelector('.catalog-close').addEventListener('click', () => dialog.close());
+    dialog.querySelector('.catalog-prev').addEventListener('click', () => move(-1));
+    dialog.querySelector('.catalog-next').addEventListener('click', () => move(1));
+    dialog.addEventListener('keydown', e => { if(e.key === 'ArrowLeft') move(-1); if(e.key === 'ArrowRight') move(1); });
+    dialog.addEventListener('click', e => { if(e.target === dialog) { const r=dialog.getBoundingClientRect(); if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) dialog.close(); } });
+});
