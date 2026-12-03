@@ -1136,6 +1136,16 @@
 .catalog-dialog-header,.catalog-dialog-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 12px}
 .catalog-dialog-controls{margin:12px 0 0}.catalog-dialog button{border:1px solid #aa8a51;border-radius:24px;background:#fffaf0;padding:10px 16px;color:#29251e;cursor:pointer}.catalog-dialog h3{margin:0;font-size:20px}.catalog-dialog p{font-size:13px;line-height:1.5}
 
+    
+        /* Rotating photographs in the main banner. */
+        .hero { isolation: isolate; overflow: hidden; }
+        .hero-slide { position: absolute; inset: 0; z-index: -1; background-position: center; background-size: cover; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; }
+        .hero-slide.is-visible { opacity: 1; }
+        .hero-content { position: relative; z-index: 1; }
+        .hero-pause { position: absolute; right: 24px; bottom: 18px; z-index: 2; padding: 8px 14px; border: 1px solid rgba(255,255,255,.6); border-radius: 30px; background: rgba(30,24,18,.6); color: #fff; font: 12px var(--font-body); cursor: pointer; }
+        .hero-pause:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+        @media (prefers-reduced-motion: reduce) { .hero-slide { transition: none; } }
+
     </style>
 </head>
 <body>
@@ -1181,7 +1191,7 @@
     <section class="hero" id="inicio">
         <div class="hero-content">
             <span class="hero-tag">Taller de Joyería Alonso // Apodaca y Guadalupe, N.L.</span>
-            <h1>Piezas que llevan <em>tu nombre</em>.</h1>
+            <h1>Joyería personalizada <em>a tu gusto</em></h1>
             <p>Joyería fina en oro y plata, hecha a mano en nuestro taller. Esclavas, placas, dijes y anillos personalizados con acabado de precisión.</p>
             <div class="cta-group">
                 <a href="#coleccion" class="btn btn-primary">VER CATÁLOGO</a>

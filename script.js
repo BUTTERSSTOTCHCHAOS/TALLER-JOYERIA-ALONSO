@@ -302,3 +302,47 @@ document.addEventListener('DOMContentLoaded', () => {
     dialog.addEventListener('keydown', e => { if(e.key === 'ArrowLeft') move(-1); if(e.key === 'ArrowRight') move(1); });
     dialog.addEventListener('click', e => { if(e.target === dialog) { const r=dialog.getBoundingClientRect(); if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom) dialog.close(); } });
 });
+
+
+// Main banner: preload each photo before fading it in; allow pausing the rotation.
+document.addEventListener('DOMContentLoaded', () => {
+    const hero = document.querySelector('.hero');
+    if (!hero) return;
+    const photos = [
+        'assets/img/hero-bg.jpg',
+        'assets/img/catalogo/cadena-nombre-diamantado-1.webp',
+        'assets/img/catalogo/esclava-militar-1.webp',
+        'assets/img/catalogo/pulso-cartier-1.webp'
+    ];
+    const gradient = 'linear-gradient(180deg, rgba(33,27,22,.32) 0%, rgba(33,27,22,.88) 100%), ';
+    const layers = [document.createElement('div'), document.createElement('div')];
+    layers.forEach(layer => { layer.className = 'hero-slide'; layer.setAttribute('aria-hidden', 'true'); hero.prepend(layer); });
+    layers[0].style.backgroundImage = gradient + `url("${photos[0]}")`;
+    layers[0].classList.add('is-visible');
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'hero-pause'; hero.append(button);
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let paused = reducedMotion.matches, index = 0, active = 0, loading = false;
+    const label = () => { button.textContent = paused ? 'Reanudar fotos' : 'Pausar fotos'; button.setAttribute('aria-label', paused ? 'Reanudar cambio de fotos del fondo' : 'Pausar cambio de fotos del fondo'); };
+    label();
+    button.addEventListener('click', () => { paused = !paused; label(); });
+    reducedMotion.addEventListener('change', e => { paused = e.matches; label(); });
+    const next = () => {
+        if (paused || document.hidden || loading) return;
+        const nextIndex = (index + 1) % photos.length;
+        const photo = new Image(); loading = true;
+        photo.onload = () => {
+            loading = false;
+            if (paused || document.hidden) return;
+            const nextLayer = 1 - active;
+            layers[nextLayer].style.backgroundImage = gradient + `url("${photos[nextIndex]}")`;
+            layers[nextLayer].classList.add('is-visible');
+            layers[active].classList.remove('is-visible');
+            active = nextLayer; index = nextIndex;
+            hero.dataset.slide = String(index);
+        };
+        photo.onerror = () => { loading = false; index = nextIndex; };
+        photo.src = photos[nextIndex];
+    };
+    window.setInterval(next, 6000);
+});
